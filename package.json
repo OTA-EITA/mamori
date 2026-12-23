@@ -16,7 +16,7 @@
     "admin": "node dist/cli.js"
   },
   "dependencies": {
-    "@simplewebauthn/server": "14.1.0",
+    "@simplewebauthn/server": "14.2.0",
     "oidc-provider": "9.16.0",
     "uqr": "0.1.3"
   },
